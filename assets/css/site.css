@@ -1,7 +1,7 @@
 /*
   BLOOM ORAL CARE Tokyo  renewal proposal
   D04 Minimal · B03 Expert · S02 Slightly rounded · C01 Full-bleed photo · K04 Raised · G02 Standard
-  H01 Full-screen photo · L05 Editorial · P01 Full bleed · M04 Brand colour menu · BG1 White · CP5 Muted · T02 Mincho · A03 Lively
+  H01 Full-screen photo · L05 Editorial · P01 Full bleed · M04 Ivory menu bar (brand green logo) · BG1 White · CP5 Muted · T02 Mincho · A03 Lively
   Website designed by Silver Fox Production ATL, Inc.
 */
 :root{
@@ -10,6 +10,7 @@
   --brand-mist:#eef3ef;
   --gold:#9f8540;           /* gold used on the current site */
   --gold-soft:#e9e1cd;
+  --ivory:#f7f3e9;          /* menu bar: warm ivory that sits well with the green logo */
   --ink:#232b27;
   --ink-soft:#5a635e;
   --line:#e3e6e2;
@@ -64,22 +65,22 @@ p{margin:0 0 1em}
   mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round'%3E%3Cpath d='M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5'/%3E%3C/svg%3E") center/contain no-repeat}
 
 /* ---------- Fixed header (M04 brand colour) ---------- */
-.site-header{position:fixed;top:0;left:0;right:0;z-index:50;height:var(--header-h);background:var(--brand);color:#fff;
-  box-shadow:0 6px 20px -14px rgba(0,30,15,.7)}
+.site-header{position:fixed;top:0;left:0;right:0;z-index:50;height:var(--header-h);background:var(--ivory);color:var(--brand-deep);
+  border-bottom:1px solid #e7e0cd;box-shadow:0 6px 20px -16px rgba(60,48,20,.45)}
 .site-header .bar{height:100%;display:flex;align-items:center;gap:22px;width:min(1320px,100% - 32px);margin-inline:auto}
-.brand{flex:none;display:flex;align-items:center;height:42px;padding:0 14px;background:#fff;border-radius:var(--radius-sm);text-decoration:none}
-.brand img{height:22px;width:auto}
+.brand{flex:none;display:flex;align-items:center;height:42px;text-decoration:none}
+.brand img{height:26px;width:auto}
 .gnav{display:flex;gap:2px;margin-left:auto}
-.gnav a{position:relative;padding:8px 12px;font-size:14px;letter-spacing:.12em;text-decoration:none;color:rgba(255,255,255,.88);white-space:nowrap;transition:color .25s}
-.gnav a::after{content:"";position:absolute;left:12px;right:12px;bottom:3px;height:1px;background:var(--gold-soft);transform:scaleX(0);transform-origin:left;transition:transform .4s var(--spring)}
-.gnav a:hover,.gnav a[aria-current="page"]{color:#fff}
+.gnav a{position:relative;padding:8px 12px;font-size:14px;letter-spacing:.12em;text-decoration:none;color:#3f5a4b;white-space:nowrap;transition:color .25s}
+.gnav a::after{content:"";position:absolute;left:12px;right:12px;bottom:3px;height:1px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform .4s var(--spring)}
+.gnav a:hover,.gnav a[aria-current="page"]{color:var(--brand)}
 .gnav a:hover::after,.gnav a[aria-current="page"]::after{transform:scaleX(1)}
 .hd-cta{display:flex;align-items:center;gap:10px;flex:none}
-.hd-tel{display:flex;align-items:center;gap:6px;color:#fff;text-decoration:none;font-family:var(--en);font-size:21px;font-weight:600;letter-spacing:.06em}
+.hd-tel{display:flex;align-items:center;gap:6px;color:var(--brand-deep);text-decoration:none;font-family:var(--en);font-size:21px;font-weight:600;letter-spacing:.06em}
 .hd-tel svg{width:16px;height:16px}
 .hd-cta .btn{min-height:40px;padding:0 16px;font-size:13.5px}
 .menu-toggle{display:none;width:44px;height:44px;margin-left:auto;border:0;background:transparent;cursor:pointer;position:relative}
-.menu-toggle span{position:absolute;left:11px;right:11px;height:1.5px;background:#fff;transition:transform .35s var(--spring),opacity .2s}
+.menu-toggle span{position:absolute;left:11px;right:11px;height:1.5px;background:var(--brand-deep);transition:transform .35s var(--spring),opacity .2s}
 .menu-toggle span:nth-child(1){top:15px}.menu-toggle span:nth-child(2){top:21px}.menu-toggle span:nth-child(3){top:27px}
 .menu-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
 .menu-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
@@ -87,14 +88,14 @@ p{margin:0 0 1em}
 @media (max-width:1180px){.hd-tel{display:none}}
 @media (max-width:980px){
   .site-header .bar{gap:10px}
-  .brand{height:38px;padding:0 10px}.brand img{height:19px}
+  .brand{height:38px}.brand img{height:21px}
   .menu-toggle{display:block}
   .hd-cta{order:2}
   .hd-cta .btn-line{display:none}
-  .gnav{position:fixed;top:var(--header-h);left:0;right:0;flex-direction:column;gap:0;background:var(--brand-deep);padding:8px 16px 18px;
+  .gnav{position:fixed;top:var(--header-h);left:0;right:0;flex-direction:column;gap:0;background:var(--ivory);border-bottom:1px solid #e7e0cd;padding:8px 16px 18px;
     max-height:calc(100dvh - var(--header-h));overflow-y:auto;transform:translateY(-8px);opacity:0;visibility:hidden;transition:transform .35s var(--spring),opacity .25s,visibility .25s}
   .gnav.open{transform:none;opacity:1;visibility:visible}
-  .gnav a{padding:14px 6px;border-bottom:1px solid rgba(255,255,255,.12);font-size:15px}
+  .gnav a{padding:14px 6px;border-bottom:1px solid #e7e0cd;font-size:15px}
   .gnav a::after{display:none}
 }
 @media (max-width:420px){.hd-cta .btn{padding:0 12px;font-size:12.5px;letter-spacing:.06em}}

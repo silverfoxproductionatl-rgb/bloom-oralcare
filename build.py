@@ -82,7 +82,7 @@ def head(page, title, desc, crumbs=None, extra_ld=None):
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">
-{robots}{canon}<meta name="theme-color" content="#017440">
+{robots}{canon}<meta name="theme-color" content="#f7f3e9">
 <meta property="og:type" content="{"website" if page == "index.html" else "article"}">
 <meta property="og:site_name" content="{CLINIC}">
 <meta property="og:title" content="{e(title)}">
