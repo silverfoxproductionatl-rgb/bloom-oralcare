@@ -388,3 +388,5 @@ body.locked .mbar{visibility:hidden}
   .hero .slide img{transform:none!important}
 }
 .hero .visual{position:absolute;inset:0}
+.nw{display:inline-block}
+@media (max-width:640px){.hero h1{font-size:clamp(25px,7.4vw,32px)}.tbl th{width:auto}.tbl td{padding-left:12px}}

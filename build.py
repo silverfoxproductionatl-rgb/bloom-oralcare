@@ -374,7 +374,7 @@ pages["index.html"] = (TITLE_TAIL,
   <div class="visual">{slides}<div class="dots">{dots}</div></div>
   <div class="copy"><div class="wrap">
     <p class="eyebrow">BLOOM ORAL CARE Tokyo</p>
-    <h1>徹底した衛生環境下で、<br>最先端の歯科医療を</h1>
+    <h1><span class="nw">徹底した</span><span class="nw">衛生環境下で、</span><br><span class="nw">最先端の</span><span class="nw">歯科医療を</span></h1>
     <p class="lead">品川駅港南口から徒歩6分。歯学博士・照山裕子が、インプラントから予防歯科まで丁寧に診療します。</p>
     <div class="ctas"><a class="btn btn-gold" href="{BOOK}" target="_blank" rel="noopener">{ICON["cal"]}WEB予約</a><a class="btn btn-ghost" href="{TEL_LINK}">{ICON["tel"]}{TEL}</a></div>
   </div></div>
