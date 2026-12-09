@@ -1,0 +1,31 @@
+name: Fetch clinic assets
+
+# Downloads the clinic's existing photos, logo and videos into assets/ and commits them,
+# so the site never depends on the old site's image URLs. Skips files that already exist.
+on:
+  push:
+    branches: [main]
+    paths: ["tools/assets.json", "tools/fetch_assets.py", ".github/workflows/assets.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pillow requests
+      - run: python3 tools/fetch_assets.py
+      - run: python3 build.py
+      - name: Commit assets
+        run: |
+          git config user.name "Silver Fox Production ATL"
+          git config user.email "silverfoxproductionatl@gmail.com"
+          git add assets *.html sitemap.xml robots.txt
+          git diff --cached --quiet || git commit -m "Add clinic photos, logo and tour videos from the current site"
+          git push

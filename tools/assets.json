@@ -1,0 +1,28 @@
+{
+  "_note": "Photos, logo, illustrations and videos carried over from the current bloom-oralcare-tokyo.jp (Studio asset storage). tools/fetch_assets.py downloads them once into assets/ and converts photos to WebP.",
+  "base": "https://storage.googleapis.com/studio-design-asset-files/projects/EjOQ9zVLOJ/",
+  "images": {
+    "hero-lounge":  {"src": "s-2400x1320_v-frms_webp_9b1ae909-6565-41c1-bc4c-ae2ca820554e.webp", "max": 2400},
+    "unit-window":  {"src": "s-2400x1320_v-frms_webp_3d60b332-6f97-4827-9267-912bbd2e8ac7.webp", "max": 2400},
+    "unit-light":   {"src": "s-2400x1320_v-frms_webp_e9af7fc0-c5b7-462c-a8ca-f84f8683df92.webp", "max": 2400},
+    "doctor":       {"src": "s-1404x1632_v-fms_webp_1fb3a2b4-7143-449f-ab67-9d0cbbb490b2.webp", "max": 1404},
+    "microscope":   {"src": "s-3776x2832_v-frms_webp_1cb227c7-d1bf-4a88-99cf-a159751b456f.webp", "max": 2000},
+    "unit-detail":  {"src": "s-3776x2832_v-frms_webp_f074337d-1129-4224-8b2f-51d9b8d04e11.webp", "max": 2000},
+    "room":         {"src": "s-3307x2826_v-frms_webp_46b310e2-6635-474a-add0-23df5f450ece.webp", "max": 2000},
+    "xray":         {"src": "s-3611x2708_v-frms_webp_89f35ee0-d82b-411e-a152-c60d9b5d9f84.webp", "max": 2000},
+    "lounge-chairs":{"src": "s-3776x2832_v-frms_webp_7d2ef915-b684-4947-bb4f-c589c63569a2.webp", "max": 2000},
+    "logo-wall":    {"src": "s-2400x1125_v-frms_webp_008ae31b-1e46-40c1-9c34-972d36a99086.webp", "max": 2400},
+    "flower-1":     {"src": "s-440x394_webp_f0b214e8-bc9f-486b-9508-69950692dd7a.webp", "keep": true},
+    "flower-2":     {"src": "s-480x579_webp_b19f20a5-6c4d-488a-9c06-e2c1383d7281.webp", "keep": true},
+    "flower-3":     {"src": "s-256x270_webp_8533fa4f-4da3-4ec7-88ab-d560876d507e.webp", "keep": true},
+    "flower-4":     {"src": "s-400x516_webp_0d066689-18fd-4384-87e0-9bf2242d3bab.webp", "keep": true},
+    "flower-5":     {"src": "s-584x528_webp_e71a4e40-73d9-44ac-80e9-1cfdd7f8cef5.webp", "keep": true},
+    "flower-6":     {"src": "s-796x700_v-fs_webp_d69f2b2c-e833-4191-93b4-2c7c6774d5f8.webp", "keep": true},
+    "logo":         {"src": "s-1200x193_v-fms_webp_41c2530b-3a28-4443-9fa7-e2d69afeb669.webp", "keep": true},
+    "logo-alt":     {"src": "s-1201x194_v-fms_webp_6d8d850c-6e45-4a22-b4c5-1042ce785513.webp", "keep": true}
+  },
+  "videos": {
+    "tour-clinic":    "s-1280x720_8d948889-2992-4da0-b6cb-5e8d07eddacf.mp4",
+    "tour-equipment": "s-1280x720_a7d2664a-b2f7-4bfc-b433-6b6217ee7f9c.mp4"
+  }
+}
